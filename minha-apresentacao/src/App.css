@@ -8,6 +8,7 @@
 @theme inline {
     --font-heading: var(--font-sans);
     --font-sans: 'Inter Variable', sans-serif;
+    --font-roboto: "Roboto Mono", monospace;
     --color-fundo-principal1: #E0DEC9;
     --color-fundo-principal2: #D1CEA7;
     --color-fundo-escuro1: #2B2B26;
